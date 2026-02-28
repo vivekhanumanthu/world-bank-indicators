@@ -6,7 +6,15 @@ __pycache__/
 .DS_Store
 .env
 logs/
-outputs/
+outputs/processed/
+outputs/metrics/
+outputs/screenshots/
+# Keep Tableau CSV exports versioned
+!outputs/tableau/
+!outputs/tableau/**/
+!outputs/tableau/**/*.csv
+outputs/tableau/**/_SUCCESS
+outputs/tableau/**/*.crc
 models/
 checkpoints/
 data/raw/

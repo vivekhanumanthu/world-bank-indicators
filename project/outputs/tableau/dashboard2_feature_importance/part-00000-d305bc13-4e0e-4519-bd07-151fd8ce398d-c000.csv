@@ -1,0 +1,5 @@
+feature,importance,importance_method,model,rank
+rolling_3_mean,0.9986212532823395,abs_pearson_corr,fallback_correlation,1
+lag_value,0.9975672629452432,abs_pearson_corr,fallback_correlation,2
+year,5.539940372334479E-4,abs_pearson_corr,fallback_correlation,3
+lag_growth_rate,3.438627961006371E-5,abs_pearson_corr,fallback_correlation,4
