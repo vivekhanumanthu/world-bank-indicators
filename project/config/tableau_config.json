@@ -1,0 +1,18 @@
+{
+  "extract_recommendation": "Use Hyper extract from outputs/tableau/*.csv for fast dashboard rendering.",
+  "default_filters": {
+    "year_range": [2000, 2024],
+    "top_n": 15
+  },
+  "mobile_layout": {
+    "enabled": true,
+    "max_tiles": 4,
+    "single_column_breakpoint": 768
+  },
+  "dashboards": [
+    "Data Health",
+    "Model Quality",
+    "Country Insights",
+    "Scale vs Cost"
+  ]
+}

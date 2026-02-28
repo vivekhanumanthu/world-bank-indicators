@@ -1,0 +1,29 @@
+app_name: WDI_Distributed_Analytics
+spark:
+  spark.sql.shuffle.partitions: "64"
+  spark.default.parallelism: "64"
+  spark.sql.adaptive.enabled: "true"
+  spark.sql.autoBroadcastJoinThreshold: "104857600"
+  spark.serializer: "org.apache.spark.serializer.KryoSerializer"
+  spark.executor.memory: "2g"
+  spark.driver.memory: "4g"
+paths:
+  raw_data: "data/raw/wdi_wide"
+  processed_parquet: "outputs/processed/wdi_parquet"
+  model_dir: "models"
+  checkpoint_dir: "checkpoints"
+  metrics_path: "outputs/metrics/metrics.json"
+pipeline:
+  repartition_on_write: 16
+  partition_columns: ["year"]
+  temporal_split:
+    train_end_year: 2016
+    val_end_year: 2019
+ml:
+  enable_distributed: false
+  cv_folds: 2
+  cv_parallelism: 1
+  bootstrap_iterations: 200
+  random_seed: 42
+  max_train_rows: 50000
+  max_test_rows: 10000

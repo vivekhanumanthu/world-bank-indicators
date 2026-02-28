@@ -1,0 +1,15 @@
+name: world-bank-wdi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pyspark=3.5.1
+  - pandas
+  - numpy
+  - scikit-learn
+  - pyyaml
+  - jupyter
+  - pytest
+  - pip:
+      - pyarrow

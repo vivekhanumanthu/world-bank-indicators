@@ -1,0 +1,12 @@
+{
+  "required_columns": [
+    "country_name",
+    "country_code",
+    "indicator_name",
+    "indicator_code"
+  ],
+  "supported_shapes": [
+    "wide_year_columns",
+    "long_format"
+  ]
+}
